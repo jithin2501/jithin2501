@@ -12,7 +12,4 @@ I'm a Computer Science student and Full Stack Developer specializing in the MERN
 ![](https://streak-stats.demolab.com/?user=jithin2501&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=jithin2501&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=jithin2501&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
